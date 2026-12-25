@@ -1,10 +1,8 @@
 {
   "v": 2,
-  "seq": 4,
-  "updated": "2026-12-25 20:15:41",
-  "revoked_ids": [
-    "LIC-9E03A16F"
-  ],
+  "seq": 5,
+  "updated": "2026-12-25 20:16:55",
+  "revoked_ids": [],
   "revoked_hwids": [],
-  "sig_b64": "N75UyARAWAupmKMFPtN3DKUhJAcRFVgZncCXk3AUmSWnDFa-706cdJS408iEoOtgM8gYGJLUDANN-Uq84B93Bg"
+  "sig_b64": "UwCPtVPNypyxzCSlqpxqqeo7LHgMPuGTMdeNVFxFaHNr5V2G6is_pfedQgT3vT1WwECD5alFN2NcGML0IrFWAA"
 }
